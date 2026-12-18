@@ -28,7 +28,7 @@ jobs:
 
       - name: Extract project
         run: |
-          unzip -q AIHubAndroid_GitHubBuild-1.zip -d source
+          unzip -q AIHubAndroid_0.2.0.zip -d source
 
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v4
