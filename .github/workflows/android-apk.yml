@@ -28,7 +28,7 @@ jobs:
 
       - name: Extract project
         run: |
-          unzip -q AIHubAndroid_0.5.5.zip -d source
+          unzip -q AIHubAndroid_0.5.6.zip -d source
 
       - name: Show extracted files
         run: |
